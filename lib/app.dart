@@ -1,3 +1,4 @@
+import 'package:buy_me_a_coffee/paymob/ui/screens/paymob_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -14,7 +15,7 @@ import 'features/onboarding/ui/screens/onboarding_screen.dart';
 import 'features/splash/ui/screens/splash_screen.dart';
 
 class BuyACoffeApp extends StatelessWidget {
-  const BuyACoffeApp({Key? key}) : super(key: key);
+  const BuyACoffeApp({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -35,7 +36,7 @@ class BuyACoffeApp extends StatelessWidget {
             darkTheme: AppTheme.darkTheme,
             themeMode: ThemeMode.light,
             debugShowCheckedModeBanner: false,
-            home: const SplashScreen(),
+            home: const PaymobScreen(),
             onGenerateRoute: (settings) => _onGenerateRoute(settings),
           ),
         );

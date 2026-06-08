@@ -1,3 +1,5 @@
+import 'package:buy_me_a_coffee/paymob/data/repo/paymob_repo.dart';
+import 'package:buy_me_a_coffee/paymob/logic/shoe_cubit.dart';
 import 'package:dio/dio.dart';
 import 'package:get_it/get_it.dart';
 import '../api/api_services.dart';
@@ -28,6 +30,10 @@ void setupGetIt() {
   getIt.registerFactory<SignUpCubit>(() => SignUpCubit(getIt<AuthRepo>()));
 
   getIt.registerFactory<OnboardingCubit>(() => OnboardingCubit());
+
+  getIt.registerLazySingleton<PaymobRepo>(() => PaymobRepo(getIt()));
+
+  getIt.registerLazySingleton<ShoeCubit>(() => ShoeCubit(paymobRepo: getIt()));
 
   print('✅ GetIt setup complete');
 }

@@ -16,7 +16,7 @@ class AppButton extends StatelessWidget {
   final MainAxisAlignment iconAlignment;
 
   const AppButton({
-    Key? key,
+    super.key,
     required this.text,
     required this.onPressed,
     this.isLoading = false,
@@ -29,7 +29,7 @@ class AppButton extends StatelessWidget {
     this.textStyle,
     this.icon,
     this.iconAlignment = MainAxisAlignment.center,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {

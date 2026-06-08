@@ -11,11 +11,11 @@ class HomeTab extends StatefulWidget {
   final VoidCallback onTriggerLightningBrewAnimation;
 
   const HomeTab({
-    Key? key,
+    super.key,
     required this.scrollController,
     required this.onAddItemToCart,
     required this.onTriggerLightningBrewAnimation,
-  }) : super(key: key);
+  });
 
   @override
   State<HomeTab> createState() => _HomeTabState();
@@ -454,7 +454,7 @@ class _HomeTabState extends State<HomeTab> {
 class _PromoJoinButton extends StatefulWidget {
   final VoidCallback onTap;
 
-  const _PromoJoinButton({Key? key, required this.onTap}) : super(key: key);
+  const _PromoJoinButton({required this.onTap});
 
   @override
   State<_PromoJoinButton> createState() => _PromoJoinButtonState();

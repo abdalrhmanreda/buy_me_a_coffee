@@ -14,7 +14,7 @@ import '../../../splash/ui/screens/splash_screen.dart';
 import '../../../onboarding/ui/widgets/onboarding_page_widget.dart';
 
 class LoginScreen extends StatefulWidget {
-  const LoginScreen({Key? key}) : super(key: key);
+  const LoginScreen({super.key});
 
   @override
   State<LoginScreen> createState() => _LoginScreenState();
@@ -437,11 +437,11 @@ class NeobrutalistSocialButton extends StatefulWidget {
   final VoidCallback onTap;
 
   const NeobrutalistSocialButton({
-    Key? key,
+    super.key,
     required this.icon,
     required this.isGoogle,
     required this.onTap,
-  }) : super(key: key);
+  });
 
   @override
   State<NeobrutalistSocialButton> createState() =>

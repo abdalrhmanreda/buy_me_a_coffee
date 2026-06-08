@@ -1,3 +1,4 @@
+import 'package:dio/dio.dart';
 import 'package:equatable/equatable.dart';
 
 class ApiErrorModel extends Equatable {
@@ -23,10 +24,26 @@ class ApiErrorModel extends Equatable {
   }
 
   factory ApiErrorModel.fromException(dynamic exception) {
+    String message = exception.toString();
+    int? statusCode;
+    dynamic responseData;
+
+    if (exception is DioException) {
+      statusCode = exception.response?.statusCode;
+      responseData = exception.response?.data;
+      if (responseData is Map<String, dynamic>) {
+        if (responseData.containsKey('detail')) {
+          message = responseData['detail'].toString();
+        } else if (responseData.containsKey('message')) {
+          message = responseData['message'].toString();
+        }
+      }
+    }
+
     return ApiErrorModel(
-      message: exception.toString(),
-      statusCode: null,
-      code: null,
+      message: message,
+      statusCode: statusCode,
+      data: responseData,
     );
   }
 

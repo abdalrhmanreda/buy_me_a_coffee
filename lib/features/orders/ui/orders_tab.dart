@@ -8,7 +8,7 @@ class OrdersTab extends StatelessWidget {
   final Function(String title, String subtitle, double price, String imageUrl)
   onReorder;
 
-  const OrdersTab({Key? key, required this.onReorder}) : super(key: key);
+  const OrdersTab({super.key, required this.onReorder});
 
   @override
   Widget build(BuildContext context) {

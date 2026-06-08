@@ -56,7 +56,7 @@ dependencies:
   shared_preferences: ^2.3.3
 
   # Fonts
-  google_fonts: ^6.3.3
+  google_fonts: ^8.1.0
 
   # Icons
   flutter_svg: ^2.0.10+1
@@ -77,6 +77,11 @@ dependencies:
 
   cupertino_icons: ^1.0.8
   iconsax_plus: ^1.0.0
+  image_picker: ^1.2.2
+  path_provider: ^2.1.5
+  path: ^1.9.1
+  sqflite: ^2.4.2+1
+  paymob: ^1.2.0
 
 dev_dependencies:
   flutter_test:
@@ -88,8 +93,24 @@ dev_dependencies:
   retrofit_generator: ^10.2.6
   build_runner: ^2.4.12
 
+  # App Icon
+  flutter_launcher_icons: ^0.14.3
+
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
+
+# App Icon Configuration
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "assets/images/app_icon.png"
+  macos:
+    generate: true
+    image_path: "assets/images/app_icon.png"
 
 # The following section is specific to Flutter packages.
 flutter:

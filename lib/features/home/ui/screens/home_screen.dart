@@ -10,7 +10,7 @@ import '../../../orders/ui/widgets/fab_quick_order.dart';
 import '../widgets/nav_bar_item.dart';
 
 class HomeScreen extends StatefulWidget {
-  const HomeScreen({Key? key}) : super(key: key);
+  const HomeScreen({super.key});
 
   @override
   State<HomeScreen> createState() => _HomeScreenState();

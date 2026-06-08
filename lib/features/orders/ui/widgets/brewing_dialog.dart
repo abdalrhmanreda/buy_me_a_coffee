@@ -9,10 +9,10 @@ class BrewingDialog extends StatefulWidget {
   final VoidCallback onViewCart;
 
   const BrewingDialog({
-    Key? key,
+    super.key,
     required this.onBrewComplete,
     required this.onViewCart,
-  }) : super(key: key);
+  });
 
   @override
   State<BrewingDialog> createState() => _BrewingDialogState();
@@ -589,7 +589,7 @@ class _ConfettiPainter extends CustomPainter {
 
 // Hot Steam vector lines widget
 class _FloatingSteamWidget extends StatefulWidget {
-  const _FloatingSteamWidget({Key? key}) : super(key: key);
+  const _FloatingSteamWidget();
 
   @override
   State<_FloatingSteamWidget> createState() => _FloatingSteamWidgetState();
@@ -668,7 +668,7 @@ class _SteamPainter extends CustomPainter {
 
 // Dripping coffee droplets falling animation widget
 class _CoffeeDropletsWidget extends StatefulWidget {
-  const _CoffeeDropletsWidget({Key? key}) : super(key: key);
+  const _CoffeeDropletsWidget();
 
   @override
   State<_CoffeeDropletsWidget> createState() => _CoffeeDropletsWidgetState();

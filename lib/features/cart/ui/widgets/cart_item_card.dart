@@ -13,7 +13,7 @@ class CartItemCard extends StatelessWidget {
   final VoidCallback onDecrement;
 
   const CartItemCard({
-    Key? key,
+    super.key,
     required this.title,
     required this.subtitle,
     required this.price,
@@ -21,7 +21,7 @@ class CartItemCard extends StatelessWidget {
     required this.imageUrl,
     required this.onIncrement,
     required this.onDecrement,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {

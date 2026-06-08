@@ -9,10 +9,10 @@ class OnboardingPageWidget extends StatelessWidget {
   final double parallaxOffset;
 
   const OnboardingPageWidget({
-    Key? key,
+    super.key,
     required this.page,
     required this.parallaxOffset,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -121,11 +121,11 @@ class HighlightedWord extends StatelessWidget {
   final Color highlightColor;
 
   const HighlightedWord({
-    Key? key,
+    super.key,
     required this.text,
     required this.highlight,
     this.highlightColor = const Color(0xFFFFD500),
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {

@@ -4,7 +4,7 @@ import '../../../../core/utils/app_text.dart';
 class CheckoutButton extends StatefulWidget {
   final VoidCallback onTap;
 
-  const CheckoutButton({Key? key, required this.onTap}) : super(key: key);
+  const CheckoutButton({super.key, required this.onTap});
 
   @override
   State<CheckoutButton> createState() => _CheckoutButtonState();

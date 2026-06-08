@@ -3,7 +3,7 @@ import 'package:iconsax_plus/iconsax_plus.dart';
 
 class FABQuickOrder extends StatefulWidget {
   final VoidCallback onTap;
-  const FABQuickOrder({Key? key, required this.onTap}) : super(key: key);
+  const FABQuickOrder({super.key, required this.onTap});
 
   @override
   State<FABQuickOrder> createState() => _FABQuickOrderState();

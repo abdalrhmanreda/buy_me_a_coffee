@@ -13,13 +13,13 @@ class CartTab extends StatelessWidget {
   final VoidCallback onExploreMenuTap;
 
   const CartTab({
-    Key? key,
+    super.key,
     required this.cartItems,
     required this.onIncrement,
     required this.onDecrement,
     required this.onCheckout,
     required this.onExploreMenuTap,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {

@@ -11,13 +11,13 @@ class BrewCard extends StatefulWidget {
   final VoidCallback onAddTap;
 
   const BrewCard({
-    Key? key,
+    super.key,
     required this.title,
     required this.subtitle,
     required this.price,
     required this.imageUrl,
     required this.onAddTap,
-  }) : super(key: key);
+  });
 
   @override
   State<BrewCard> createState() => _BrewCardState();
@@ -149,7 +149,7 @@ class _BrewCardState extends State<BrewCard> {
 class _AddButton extends StatefulWidget {
   final VoidCallback onTap;
 
-  const _AddButton({Key? key, required this.onTap}) : super(key: key);
+  const _AddButton({required this.onTap});
 
   @override
   State<_AddButton> createState() => _AddButtonState();

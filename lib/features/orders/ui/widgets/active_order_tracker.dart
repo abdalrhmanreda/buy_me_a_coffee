@@ -4,7 +4,7 @@ import '../../../../core/helpers/spacing.dart';
 import '../../../../core/utils/app_text.dart';
 
 class ActiveOrderTracker extends StatefulWidget {
-  const ActiveOrderTracker({Key? key}) : super(key: key);
+  const ActiveOrderTracker({super.key});
 
   @override
   State<ActiveOrderTracker> createState() => _ActiveOrderTrackerState();

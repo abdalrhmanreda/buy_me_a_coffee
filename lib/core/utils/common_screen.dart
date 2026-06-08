@@ -13,7 +13,7 @@ class CommonScreen extends StatelessWidget {
   final VoidCallback? onBackPressed;
 
   const CommonScreen({
-    Key? key,
+    super.key,
     required this.child,
     this.appBarTitle,
     this.showAppBar = true,
@@ -22,7 +22,7 @@ class CommonScreen extends StatelessWidget {
     this.floatingActionButtonLocation,
     this.hasBackButton = true,
     this.onBackPressed,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {

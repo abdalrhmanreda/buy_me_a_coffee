@@ -10,13 +10,13 @@ class PastOrderCard extends StatefulWidget {
   final VoidCallback onReorder;
 
   const PastOrderCard({
-    Key? key,
+    super.key,
     required this.title,
     required this.date,
     required this.price,
     required this.imageUrl,
     required this.onReorder,
-  }) : super(key: key);
+  });
 
   @override
   State<PastOrderCard> createState() => _PastOrderCardState();

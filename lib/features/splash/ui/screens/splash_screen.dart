@@ -6,7 +6,7 @@ import '../../../../core/helpers/spacing.dart';
 import '../../../../core/utils/app_text.dart';
 
 class SplashScreen extends StatefulWidget {
-  const SplashScreen({Key? key}) : super(key: key);
+  const SplashScreen({super.key});
 
   @override
   State<SplashScreen> createState() => _SplashScreenState();
@@ -37,7 +37,7 @@ class _SplashScreenState extends State<SplashScreen> with TickerProviderStateMix
   void _navigateToHome() {
     Future.delayed(AppDurations.splashDuration, () {
       if (mounted) {
-        context.navigateToReplacement<void, void>('/onboarding');
+        context.navigateToReplacement<void, void>('/home');
       }
     });
   }

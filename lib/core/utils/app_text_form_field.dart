@@ -25,7 +25,7 @@ class AppTextFormField extends StatefulWidget {
   final InputDecoration? decoration;
 
   const AppTextFormField({
-    Key? key,
+    super.key,
     this.label,
     this.hint,
     this.initialValue,
@@ -46,7 +46,7 @@ class AppTextFormField extends StatefulWidget {
     this.onTap,
     this.textCapitalization = TextCapitalization.none,
     this.decoration,
-  }) : super(key: key);
+  });
 
   @override
   State<AppTextFormField> createState() => _AppTextFormFieldState();

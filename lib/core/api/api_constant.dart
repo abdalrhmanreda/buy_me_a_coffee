@@ -1,5 +1,6 @@
 class ApiConstant {
-  static const String baseUrl = 'https://api.example.com';
+  static const String baseUrl = 'https://accept.paymob.com/';
+  static const String createIntenetion = '/v1/intention/';
   static const int connectTimeoutSeconds = 30;
   static const int receiveTimeoutSeconds = 30;
 
@@ -11,6 +12,20 @@ class ApiConstant {
 
   static const String userProfile = '/users/profile';
   static const String updateProfile = '/users/profile';
+  static const String scretKey = String.fromEnvironment(
+    'PAYMOB_SECRET_KEY',
+    defaultValue: '',
+  );
+  static const String apiKey = String.fromEnvironment(
+    'PAYMOB_API_KEY',
+    defaultValue: '',
+  );
+  static const String publicKey = String.fromEnvironment(
+    'PAYMOB_PUBLIC_KEY',
+    defaultValue: '',
+  );
 
   static const String getHome = '/home';
+  static const String paymobAuth = 'api/auth/tokens';
+  static List<int> paymentMethodsIds = [4366762, 4380726];
 }

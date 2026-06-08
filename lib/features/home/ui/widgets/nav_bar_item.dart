@@ -9,13 +9,13 @@ class NavBarItem extends StatefulWidget {
   final bool showBadge;
 
   const NavBarItem({
-    Key? key,
+    super.key,
     required this.icon,
     required this.label,
     required this.isActive,
     required this.onTap,
     this.showBadge = false,
-  }) : super(key: key);
+  });
 
   @override
   State<NavBarItem> createState() => _NavBarItemState();

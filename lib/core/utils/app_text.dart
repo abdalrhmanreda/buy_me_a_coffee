@@ -18,7 +18,7 @@ class AppText extends StatelessWidget {
 
   const AppText(
     this.text, {
-    Key? key,
+    super.key,
     this.fontSize,
     this.fontWeight,
     this.color,
@@ -31,7 +31,7 @@ class AppText extends StatelessWidget {
     this.fontFamily = 'Exo2',
     this.underline = false,
     this.bold = false,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -65,14 +65,14 @@ class AppHeading extends StatelessWidget {
 
   const AppHeading(
     this.text, {
-    Key? key,
+    super.key,
     this.fontSize = 24,
     this.fontWeight = FontWeight.w700,
     this.color,
     this.maxLines,
     this.overflow,
     this.textAlign,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -100,14 +100,14 @@ class AppSubheading extends StatelessWidget {
 
   const AppSubheading(
     this.text, {
-    Key? key,
+    super.key,
     this.fontSize = 18,
     this.fontWeight = FontWeight.w600,
     this.color,
     this.maxLines,
     this.overflow,
     this.textAlign,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -135,14 +135,14 @@ class AppBodyText extends StatelessWidget {
 
   const AppBodyText(
     this.text, {
-    Key? key,
+    super.key,
     this.fontSize = 14,
     this.fontWeight = FontWeight.w400,
     this.color,
     this.maxLines,
     this.overflow,
     this.textAlign,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {
